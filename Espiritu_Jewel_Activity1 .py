@@ -1,0 +1,6 @@
+print("Name: Espiritu, Jewel D.")
+print("Age: 18")
+print("Course: Information Technology")
+print("Section: BSIT S10")
+print("Address: 135 Sanggumay st Barangay Dimasalang Cabanatuan City Ν.Ε")
+print("Favorite Hobby: Playing Video Games")
